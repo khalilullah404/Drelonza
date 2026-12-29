@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#0e121a" />
   <title>Drelonza Seafood Exports - Fish &amp; Seafood Export from India | Khalilullah</title>
   <meta name="description" content="Drelonza Seafood Exports by Khalilullah - Trusted fish, crab, and seafood export from India" />
   <meta name="keywords" content="Fish Export India, Seafood Export India, Crab Export India, Fresh Fish Export" />
@@ -366,7 +368,16 @@
 
   <footer>
     &copy; 2026 Drelonza &bull; Khalilullah &bull; export@Drelonza.com. All rights reserved.
-  </footer>
+    </footer>
 
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js");
+    });
+  }
+
+</script>
 </body>
 </html>
+
